@@ -3,7 +3,7 @@
   "name": "AI Summary",
   "version": "1.0.0",
   "minAppVersion": "0.15.0",
-  "description": "使用 AI 模型自动为笔记生成摘要，并写入笔记属性。",
+  "description": "使用 AI 模型自动为笔记生成摘要，并写入笔记属性。属性。 Use an AI model to automatically generate summaries for notes and write them into the note properties.",
   "author": "luqu",
   "authorUrl": "https://github.com/hondahybird/obsidian-ai-summary.git",
   "isDesktopOnly": false
