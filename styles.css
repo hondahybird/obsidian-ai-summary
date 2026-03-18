@@ -1,0 +1,6 @@
+/* AI 摘要插件样式（可选） */
+
+/* 设置页面说明文字对齐 */
+.ai-summary-help ol {
+  padding-left: 1.2em;
+}
